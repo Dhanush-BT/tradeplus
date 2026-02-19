@@ -1,0 +1,180 @@
+/* ===== SIDE NAVIGATION ===== */
+.sidenav {
+    width: 240px;
+    min-height: 100vh;
+    background: #1a2332;
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 60;
+    overflow-y: auto;
+}
+
+/* Logo Area */
+.sidenav-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 20px 20px 24px;
+    text-decoration: none;
+}
+
+.sidenav-logo-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    background: rgba(100, 182, 172, 0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #64B6AC;
+    flex-shrink: 0;
+}
+
+.sidenav-logo-icon svg {
+    width: 22px;
+    height: 22px;
+}
+
+.sidenav-logo-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.sidenav-logo-title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #fff;
+    letter-spacing: -0.3px;
+    line-height: 1.2;
+}
+
+.sidenav-logo-sub {
+    font-size: 0.7rem;
+    color: #64748b;
+    font-weight: 400;
+}
+
+/* Navigation Links */
+.sidenav-links {
+    flex: 1;
+    padding: 0 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.sidenav-section {
+    font-size: 0.65rem;
+    font-weight: 600;
+    color: #475569;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    padding: 20px 12px 8px;
+}
+
+.sidenav-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #94a3b8;
+    text-decoration: none;
+    transition: all 150ms ease;
+    cursor: pointer;
+}
+
+.sidenav-link:hover {
+    background: rgba(255, 255, 255, 0.05);
+    color: #cbd5e1;
+}
+
+.sidenav-link.active {
+    background: #2563eb;
+    color: #fff;
+    font-weight: 600;
+}
+
+.sidenav-link .material-symbols-outlined {
+    font-size: 20px;
+}
+
+/* Bottom User Section */
+.sidenav-user {
+    padding: 16px 16px 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    transition: background 150ms ease;
+}
+
+.sidenav-user:hover {
+    background: rgba(255, 255, 255, 0.03);
+}
+
+.sidenav-user-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: #64B6AC;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-weight: 700;
+    font-size: 0.875rem;
+    flex-shrink: 0;
+}
+
+.sidenav-user-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.sidenav-user-name {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #e2e8f0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.sidenav-user-role {
+    font-size: 0.7rem;
+    color: #64748b;
+}
+
+.sidenav-user-chevron {
+    color: #475569;
+    font-size: 18px;
+}
+
+/* Layout helper — pages using SideNav should offset left */
+.sidenav-page-content {
+    margin-left: 240px;
+}
+
+/* Hide sidenav on mobile, show hamburger */
+@media (max-width: 1023px) {
+    .sidenav {
+        transform: translateX(-100%);
+        transition: transform 250ms ease;
+    }
+
+    .sidenav.open {
+        transform: translateX(0);
+    }
+
+    .sidenav-page-content {
+        margin-left: 0;
+    }
+}

@@ -1,0 +1,65 @@
+.team {
+    background: var(--white);
+}
+
+.team-grid {
+    display: flex;
+    justify-content: center;
+    gap: 48px;
+    flex-wrap: wrap;
+}
+
+.team-member {
+    text-align: center;
+    transition: transform var(--transition-base);
+}
+
+.team-member:hover {
+    transform: translateY(-6px);
+}
+
+.member-avatar {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin: 0 auto 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: var(--shadow-md);
+    transition: box-shadow var(--transition-base);
+}
+
+.team-member:hover .member-avatar {
+    box-shadow: var(--shadow-xl);
+}
+
+.avatar-initials {
+    font-size: var(--font-size-xl);
+    font-weight: 700;
+    color: rgba(0, 0, 0, 0.5);
+}
+
+.member-name {
+    font-size: var(--font-size-base);
+    font-weight: 700;
+    color: var(--gray-900);
+    margin-bottom: 4px;
+}
+
+.member-role {
+    font-size: var(--font-size-xs);
+    color: var(--text-muted);
+    font-weight: 500;
+}
+
+@media (max-width: 600px) {
+    .team-grid {
+        gap: 32px;
+    }
+
+    .member-avatar {
+        width: 80px;
+        height: 80px;
+    }
+}
